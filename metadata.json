@@ -1,0 +1,6 @@
+{
+  "name": "GreaseSketch",
+  "description": "Lightweight 2D/3D hybrid animation studio inspired by Blender's Grease Pencil for Android touch screens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
